@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">DEUS EX LUMEN</title><desc id="desc">Independent studio for systems, signal and story. Dark editorial title with a crimson orbital signal.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26282d" stroke-width="1"/></pattern><radialGradient id="halo"><stop stop-color="#861d29" stop-opacity=".27"/><stop offset="1" stop-color="#08090b" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect x="28" y="28" width="1144" height="364"/></clipPath></defs>
+<rect width="1200" height="420" fill="#08090b"/>
+<g clip-path="url(#frame)"><rect x="28" y="28" width="1144" height="364" fill="url(#grid)" opacity=".55"/><circle cx="934" cy="210" r="248" fill="url(#halo)"/><g fill="none" stroke="#565960"><circle cx="934" cy="210" r="154" stroke-dasharray="2 7"/><circle cx="934" cy="210" r="116"/><circle cx="934" cy="210" r="72" stroke-dasharray="28 6"/><ellipse cx="934" cy="210" rx="188" ry="62" transform="rotate(-37 934 210)" stroke="#a8a39c" stroke-opacity=".55"/><path d="M746 210H1122M934 40V380" stroke="#45474c" stroke-dasharray="3 7"/></g><circle cx="934" cy="210" r="31" fill="#861d29" stroke="#d67c87" stroke-width="1.5"/><circle cx="934" cy="210" r="5" fill="#f4f0e8"/><circle cx="1038" cy="128" r="8" fill="#e2a2a8"/><path d="M1038 128L1090 80H1140" stroke="#e2a2a8" fill="none"/><text x="1140" y="70" text-anchor="end" fill="#c6a9ab" font-family="monospace" font-size="12" letter-spacing="2">SIGNAL / 01</text></g>
+<rect x="28" y="28" width="1144" height="364" fill="none" stroke="#44464a"/>
+<path d="M28 52V28H52M1148 28H1172V52M28 368V392H52M1148 392H1172V368" fill="none" stroke="#f4f0e8" stroke-width="2"/>
+<rect x="62" y="58" width="9" height="9" fill="#d16b76"/><text x="83" y="67" font-family="monospace" font-size="15" letter-spacing="3" fill="#b9b6b0">INDEPENDENT CREATIVE &amp; ENGINEERING PRACTICE</text>
+<text x="58" y="178" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="108" letter-spacing="-5" fill="#f4f0e8">DEUS EX</text>
+<text x="58" y="288" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="126" letter-spacing="-5" fill="#f4f0e8">LUMEN<tspan fill="#d16b76">.</tspan></text>
+<path d="M64 317H704" stroke="#861d29" stroke-width="2"/>
+<text x="64" y="354" font-family="monospace" font-size="24" letter-spacing="3" fill="#d4d0c9">SYSTEMS / SIGNAL / STORY</text>
+<text x="1136" y="355" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#9d9a95">FIG. 01 — THE OBSERVER</text>
+</svg>
