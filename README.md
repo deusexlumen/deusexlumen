@@ -1,57 +1,76 @@
-# Deus Ex Lumen
+<div align="center">
 
-**Software engineering · Agentic AI · Creative technology**
+[![DEUS EX LUMEN — Systems / Signal / Story](assets/studio-header.svg)](https://deusexlumen.kimi.place)
 
-[**Explore my portfolio ↗**](https://deusexlumen.kimi.place) · [Get in touch](mailto:deusexlumen@airmail.cc)
+**[ENTER THE PORTFOLIO ↗](https://deusexlumen.kimi.place)** &nbsp; / &nbsp; [Contact](mailto:deusexlumen@airmail.cc)
 
-I develop software, agentic systems and independent audiovisual projects. My work spans practical engineering, experimental systems and the intersection of technology, art and philosophy.
+</div>
 
-## Featured project
+I build software, agentic systems and independent audiovisual work. Different mediums, one recurring question: **what happens when a system starts to reflect on itself?**
 
-### [Der Ping in der Maschine](https://da.gd/PING)
+## 01 / In focus
 
-*An independent German-language podcast and research project.*
+[![Der Ping in der Maschine — Book / Podcast / Research](assets/ping-feature.svg)](https://da.gd/PING)
 
-What happens when systems observe, interpret and correct themselves? An exploration of artificial intelligence, feedback, decision-making and the role of friction in human and machine reasoning.
+An independent German-language book, podcast and research project on observation, feedback, decision-making and the productive role of friction.
 
-[Project website](https://da.gd/PING) · [Podcast — Episode 1](https://youtu.be/rG4uyVKsqPs)
+**[Explore the project ↗](https://da.gd/PING)** &nbsp; / &nbsp; [Listen to episode 01](https://youtu.be/rG4uyVKsqPs)
 
-## Selected work
+## 02 / The laboratory
 
-### AI systems & engineering
+*Systems that reason, render, observe and act.*
 
-| Project | Focus |
-| --- | --- |
-| [AXIOM](https://github.com/deusexlumen/AXIOM) | Agent-native development framework with deterministic checks, pipelines and MCP tooling. |
-| [CodeWhisper](https://github.com/deusexlumen/codewhisper) | Voice-based AI sparring partner with Gemini Live, reasoning roles and background critique. |
-| [sleep-runtime](https://github.com/deusexlumen/sleep-runtime) | Experimental Python reference implementation exploring the limits of self-observation and verification. |
-| [Audio Visualizer Pro](https://github.com/deusexlumen/audio-visualizer-pro) | GPU-accelerated audiovisual rendering with HDR, OpenGL and FFmpeg. |
+| Project | What it explores |
+| :--- | :--- |
+| **[AXIOM](https://github.com/deusexlumen/AXIOM)** | Agent-native engineering with deterministic checks, pipelines and MCP. |
+| **[CodeWhisper](https://github.com/deusexlumen/codewhisper)** | Voice-based AI sparring, reasoning roles and background critique. |
+| **[sleep-runtime](https://github.com/deusexlumen/sleep-runtime)** | The limits of self-observation and verification. An experimental Python reference implementation. |
+| **[Audio Visualizer Pro](https://github.com/deusexlumen/audio-visualizer-pro)** | GPU-accelerated audiovisual rendering, HDR, OpenGL and FFmpeg. |
 
-### Creative technology & independent projects
+## 03 / The studio
 
-| Project | Focus |
-| --- | --- |
-| [K.I.M.I. — The Wrapped Intention](https://kimi-wrapped-intention.pages.dev/) | Independent AI-assisted music and audiovisual art, with an original artist persona and interactive debut album. [Source](https://github.com/deusexlumen/kimi-wrapped-intention) · [Press](https://github.com/deusexlumen/kimi-wrapped-intention/blob/main/PRESS.md) |
-| [Latte — Die Latte liegt am Boden](https://github.com/deusexlumen/latte-app) | Experimental game world about institutions, bureaucracy and the gap between appearances and reality. Early Godot prototype. [Play in browser](https://deusexlumen.github.io/latte-app/) |
-| [K.I.M.I. — ERROR LOOP](https://github.com/deusexlumen/kimi-error-loop) | Interactive audiovisual release combining music, typography and WebGL. [Release site](https://deusexlumen.github.io/kimi-error-loop/) |
+*Music, visual systems, interactive worlds.*
 
-### Web & client projects
+**[K.I.M.I. / THE WRAPPED INTENTION](https://kimi-wrapped-intention.pages.dev/)**  
+An independent AI-assisted music and audiovisual art project, featuring an original artist persona and interactive debut album.  
+[Album repository](https://github.com/deusexlumen/kimi-wrapped-intention) · [Press](https://github.com/deusexlumen/kimi-wrapped-intention/blob/main/PRESS.md)
 
-| Project | Focus |
-| --- | --- |
-| [DOMIART](https://domiart-moresa.de) | Marketing website for a Dortmund construction business. Astro, GSAP and local landing pages. [Source](https://github.com/deusexlumen/domiart-website) |
-| [Firmenwebsite Samu](https://github.com/deusexlumen/firmenwebsite-samu) | Lightweight business website with scroll animation and a performance budget for weaker devices. |
+**[K.I.M.I. / ERROR LOOP](https://deusexlumen.github.io/kimi-error-loop/)**  
+Music, typography and WebGL as an interactive release experience.  
+[Repository](https://github.com/deusexlumen/kimi-error-loop)
 
-## How I work
+**[LATTE / DIE LATTE LIEGT AM BODEN](https://github.com/deusexlumen/latte-app)**  
+An experimental game world about institutions and the gap between appearances and reality. Early Godot prototype.  
+[Enter the world ↗](https://deusexlumen.github.io/latte-app/)
 
-I start with the problem, not the framework. I make assumptions and architectural decisions explicit, use feedback to refine the system, and rely on tests and documentation to keep results reproducible and understandable.
+## 04 / Applied work
 
-AI agents are part of my development workflow. Architecture, decisions and delivery remain my responsibility.
+*Ideas are only useful if they survive implementation.*
 
-**Technical focus:** TypeScript · Python · Rust · web development · LLM integration · MCP · automation · creative coding
+**[DOMIART](https://domiart-moresa.de)**  
+Marketing website for a Dortmund construction business. Astro, GSAP and local landing pages. [Source](https://github.com/deusexlumen/domiart-website)
 
-## Work with me
+**[Firmenwebsite Samu](https://github.com/deusexlumen/firmenwebsite-samu)**  
+A lightweight business website with scroll animation and a performance budget for weaker devices.
 
-Available for freelance web development, AI integration, automation and creative technology projects, as well as full-stack development and LLM engineering roles.
+## 05 / Method
 
-[**Portfolio**](https://deusexlumen.kimi.place) · [**Email**](mailto:deusexlumen@airmail.cc) · Germany / remote
+> The error is not necessarily the enemy. Sometimes it is the first useful signal.
+
+I start with the problem, not the framework. I make assumptions explicit, use feedback to refine the architecture, and keep results reproducible through tests and documentation. AI agents are part of my workflow; decisions and delivery remain my responsibility.
+
+`TypeScript` · `Python` · `Rust` · `LLM integration` · `MCP` · `Automation` · `Creative coding`
+
+---
+
+<div align="center">
+
+**D E U S &nbsp; E X &nbsp; L U M E N**
+
+Independent creative & engineering practice · Germany / remote
+
+Freelance projects and engineering opportunities
+
+[Portfolio ↗](https://deusexlumen.kimi.place) &nbsp; / &nbsp; [Email](mailto:deusexlumen@airmail.cc)
+
+</div>
