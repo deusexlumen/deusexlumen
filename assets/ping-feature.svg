@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Der Ping in der Maschine</title><desc id="desc">An editorial project cover, with a red waveform crossing a pale field.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c6c1b8" stroke-width=".6"/></pattern></defs>
+<rect width="1200" height="300" fill="#f4f0e8"/><rect x="24" y="24" width="1152" height="252" fill="url(#grid)" opacity=".5"/><rect x="24" y="24" width="1152" height="252" fill="none" stroke="#b7afa4"/>
+<rect x="48" y="46" width="9" height="9" fill="#861d29"/><text x="68" y="55" font-size="14" font-family="monospace" letter-spacing="2" fill="#49474a">FEATURED WORK / 001</text>
+<text x="46" y="132" font-family="Georgia, serif" font-size="76" font-weight="bold" letter-spacing="-2" fill="#15171c">Der Ping</text><text x="46" y="212" font-family="Georgia, serif" font-size="76" font-weight="bold" letter-spacing="-3" fill="#15171c">in der Maschine.</text>
+<path d="M48 241H666" stroke="#861d29" stroke-width="2"/><text x="48" y="263" font-family="monospace" font-size="13" letter-spacing="2" fill="#565357">BOOK / PODCAST / RESEARCH</text>
+<g fill="none"><circle cx="956" cy="150" r="102" stroke="#a9a197" stroke-dasharray="2 5"/><circle cx="956" cy="150" r="74" stroke="#c2b9ae"/><circle cx="956" cy="150" r="46" stroke="#c2b9ae"/><path d="M760 150H854L878 128L907 194L938 66L961 230L986 114L1012 150H1150" stroke="#861d29" stroke-width="3" stroke-linejoin="round"/><circle cx="938" cy="66" r="5" fill="#861d29" stroke="#f4f0e8" stroke-width="2"/></g><text x="1148" y="263" text-anchor="end" font-family="monospace" font-size="12" fill="#565357" letter-spacing="1">FIG. 02 / FEEDBACK</text>
+</svg>
