@@ -1,8 +1,8 @@
 <div align="center">
 
-[![DEUS EX LUMEN — Systems / Signal / Story](assets/studio-header.svg)](https://deusexlumen.kimi.place)
+[![DEUS EX LUMEN — Systems / Signal / Story](assets/studio-header.svg)](https://deus-ex-lumen.pages.dev/)
 
-**[ENTER THE PORTFOLIO ↗](https://deusexlumen.kimi.place)** &nbsp; / &nbsp; [Contact](mailto:deusexlumen@airmail.cc)
+**[ENTER THE PORTFOLIO ↗](https://deus-ex-lumen.pages.dev/)** &nbsp; / &nbsp; [Contact](mailto:deusexlumen@airmail.cc)
 
 </div>
 
@@ -71,6 +71,6 @@ Independent creative & engineering practice · Germany / remote
 
 Freelance projects and engineering opportunities
 
-[Portfolio ↗](https://deusexlumen.kimi.place) &nbsp; / &nbsp; [Email](mailto:deusexlumen@airmail.cc)
+[Portfolio ↗](https://deus-ex-lumen.pages.dev/) &nbsp; / &nbsp; [Email](mailto:deusexlumen@airmail.cc)
 
 </div>
