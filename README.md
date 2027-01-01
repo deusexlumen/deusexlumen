@@ -10,11 +10,11 @@ I build software, agentic systems and independent audiovisual work. Different me
 
 ## 01 / In focus
 
-[![Der Ping in der Maschine — Book / Podcast / Research](assets/ping-feature.svg)](https://deusexlumen.github.io/der-ping-in-der-maschine/))
+[![Der Ping in der Maschine — Book / Podcast / Research](assets/ping-feature.svg)](https://deusexlumen.github.io/der-ping-in-der-maschine/)
 
 An independent German-language book, podcast and research project on observation, feedback, decision-making and the productive role of friction.
 
-**[Explore the project ↗](https://da.gd/PING)** &nbsp; / &nbsp; [Listen to episode 01](https://youtu.be/rG4uyVKsqPs)
+**[Explore the project ↗](https://deusexlumen.github.io/der-ping-in-der-maschine/)** &nbsp; / &nbsp; [Listen to episode 01](https://youtu.be/rG4uyVKsqPs)
 
 ## 02 / The laboratory
 
